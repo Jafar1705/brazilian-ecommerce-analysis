@@ -1,0 +1,13 @@
+name: brazillian_ecommerce_dataset
+channels:
+  - defaults
+dependencies:
+  - python-duckdb
+  - jupyterlab
+  - pandas
+  - python=3.12
+  - numpy
+  - matplotlib
+  - seaborn
+  - notebook
+prefix: C:\Users\ASUS\miniconda3\envs\brazillian_ecommerce_dataset
